@@ -38,4 +38,10 @@ public class GradeAnalyzerTest {
             new ArrayList<>(Arrays.asList(88, 88, 88));
         assertEquals(88.0, GradeAnalyzer.calculateAverage(scores));
     }
+    @Test
+    void calculateAverage_handleBoundaryScores() {
+        ArrayList<Integer> scores =
+            new ArrayList<>(Arrays.asList(0, 100));
+        assertEquals(50.0, GradeAnalyzer.calculateAverage(scores));
+    }
 }

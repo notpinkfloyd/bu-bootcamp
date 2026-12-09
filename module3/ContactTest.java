@@ -36,4 +36,10 @@ public class ContactTest {
     void toString_containsPhone() {
         assertTrue(contact.toString().contains("+1 617 555 0101"));
     }
+        @Test 
+    void getPhone_preservesLeadingZeros() {
+        Contact c = new Contact("Test", "00123");
+        assertEquals("00123", c.getPhone());
+    }
 }
+
